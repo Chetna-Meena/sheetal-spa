@@ -155,6 +155,16 @@
   .svc-card h3{ font-size:22px; margin-bottom:10px; }
   .svc-card p{ font-size:14.5px; color: var(--ink-soft); line-height:1.65; }
   .svc-price{ margin-top:18px; font-family:'Cormorant Garamond',serif; font-size:20px; color: var(--terracotta-deep); }
+  .svc-footer{ display:flex; align-items:center; justify-content:space-between; margin-top:18px; }
+  .svc-footer .svc-price{ margin-top:0; }
+  .svc-call{
+    display:inline-flex; align-items:center; gap:7px;
+    background: var(--sage-pale); color: var(--sage-deep);
+    font-size:13px; font-weight:500; letter-spacing:.02em;
+    padding:9px 16px; border-radius:999px;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+  }
+  .svc-call:hover{ background: var(--terracotta-deep); color:#fff7ee; transform: translateY(-2px); }
 
   @media (max-width:900px){ .svc-grid{ grid-template-columns: 1fr 1fr; } }
   @media (max-width:600px){ .svc-grid{ grid-template-columns: 1fr; } }
@@ -310,37 +320,55 @@
         <div class="svc-icon">🌿</div>
         <h3>Traditional Thai Massage</h3>
         <p>Full-body stretching and acupressure to release deep tension and restore mobility.</p>
-        <div class="svc-price">60 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">60 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
       <div class="svc-card">
         <div class="svc-icon">🕯️</div>
         <h3>Aroma Oil Massage</h3>
         <p>Slow, warming strokes with essential oils to calm the nervous system.</p>
-        <div class="svc-price">75 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">75 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
       <div class="svc-card">
         <div class="svc-icon">🔥</div>
         <h3>Hot Stone Therapy</h3>
         <p>Heated stones melt away muscle stiffness and improve circulation.</p>
-        <div class="svc-price">90 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">90 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
       <div class="svc-card">
         <div class="svc-icon">🦶</div>
         <h3>Thai Foot Reflexology</h3>
         <p>Pressure-point foot therapy that resets the whole body from the ground up.</p>
-        <div class="svc-price">45 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">45 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
       <div class="svc-card">
         <div class="svc-icon">💆</div>
         <h3>Head, Neck & Shoulder</h3>
         <p>Targeted relief for screen-fatigue, tension headaches and tight shoulders.</p>
-        <div class="svc-price">30 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">30 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
       <div class="svc-card">
         <div class="svc-icon">✨</div>
         <h3>Signature Sheetal Ritual</h3>
         <p>Our full experience — scrub, massage and hot compress in one unhurried session.</p>
-        <div class="svc-price">120 min</div>
+        <div class="svc-footer">
+          <div class="svc-price">120 min</div>
+          <a href="tel:09251294326" class="svc-call">📞 Call to Book</a>
+        </div>
       </div>
     </div>
   </div>
